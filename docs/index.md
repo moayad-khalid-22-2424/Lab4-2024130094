@@ -1,9 +1,26 @@
 # Lab 4 - CI/CD
 
-Welcome to my MkDocs website.
+## Personal Resume
 
-Name: SHADAD MOAYAD KHALID H
+- Name: SHADAD MOAYAD KHALID H
+- Student ID: 2024130094
+- University: Harbin Institute of Technology
+- Major: Software Engineering
 
-Student ID: 2024130094
+## Technical Skills
 
-GitHub Actions CI/CD Experiment.
+- Java
+- Git and GitHub
+- Maven
+- GitHub Actions
+- Jenkins
+- MkDocs
+
+## Project Experience
+
+Lab 4: Continuous Integration and Continuous
+Deployment (CI/CD).
+
+Successfully built a Java project using Maven,
+configured GitHub Actions and Jenkins, and
+deployed a documentation website to GitHub Pages.
