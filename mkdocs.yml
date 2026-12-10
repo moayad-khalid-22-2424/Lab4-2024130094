@@ -1,0 +1,8 @@
+site_name: Lab4 - 2024130094
+site_author: SHADAD MOAYAD KHALID H
+
+theme:
+  name: mkdocs
+
+nav:
+  - Home: index.md
